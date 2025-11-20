@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/ConnectSupport/page": "app/ConnectSupport/page.js",
+  "/Helpline/page": "app/Helpline/page.js",
+  "/LearningHub/page": "app/LearningHub/page.js",
+  "/NewsUpdates/page": "app/NewsUpdates/page.js"
+}
